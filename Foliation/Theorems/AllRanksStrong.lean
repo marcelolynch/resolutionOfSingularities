@@ -22,3 +22,6 @@ theorem boundaryBranchesNoSelfCrossingOnScheme : AllRanks.Global.Assembly.Bounda
 theorem boundaryLociSaturated : AllRanks.Global.Assembly.BoundaryLociSaturated.{u} := AllRanks.Global.Assembly.boundaryLociSaturated
 
 end Foliation.Theorems
+
+/-- A deliberate error for the Cuenca partial-failure test. -/
+theorem cuencaPartialFailureBreak : (1 : Nat) = 2 := rfl

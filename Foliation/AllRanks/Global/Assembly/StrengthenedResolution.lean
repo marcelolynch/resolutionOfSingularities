@@ -55,3 +55,6 @@ theorem foliationReductionAnyRankBadLocusWithFreeAction_holds : Statement.Foliat
   foliationReductionAnyRankBadLocusWithFreeAction_of_badLocus_isClosed badLocus_isClosed
 
 end Foliation.AllRanks.Global.Assembly
+
+/-- A probe for the Cuenca partial-failure test. -/
+theorem cuencaPartialFailureProbe : True := trivial
